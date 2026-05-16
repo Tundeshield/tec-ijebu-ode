@@ -29,10 +29,8 @@
   .page {
     max-width: 680px;
     margin: 0 auto;
-    padding: 0;
   }
 
-  /* HERO */
   .hero {
     padding: 64px 32px 48px;
     text-align: center;
@@ -68,7 +66,6 @@
   }
 
   .eyebrow {
-    font-family: 'DM Sans', sans-serif;
     font-size: 11px;
     font-weight: 500;
     letter-spacing: 0.18em;
@@ -127,7 +124,6 @@
     line-height: 1.5;
   }
 
-  /* SECTION */
   .section {
     padding: 40px 32px;
     border-bottom: 0.5px solid var(--border);
@@ -148,7 +144,6 @@
     color: var(--mid);
   }
 
-  /* PILLARS */
   .pillars {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -157,24 +152,18 @@
   }
 
   .pillar {
-    padding: 16px;
+    padding: 18px;
     border: 0.5px solid var(--border);
     border-radius: 8px;
     background: white;
   }
 
-  .pillar-icon {
-    font-size: 20px;
-    margin-bottom: 8px;
-    display: block;
-  }
-
   .pillar-title {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 17px;
+    font-size: 18px;
     font-weight: 600;
     color: var(--charcoal);
-    margin-bottom: 4px;
+    margin-bottom: 6px;
   }
 
   .pillar-desc {
@@ -183,7 +172,6 @@
     line-height: 1.5;
   }
 
-  /* FORM */
   .form-section {
     padding: 40px 32px;
     background: var(--charcoal);
@@ -276,8 +264,8 @@
   .success-msg {
     display: none;
     text-align: center;
-    padding: 20px;
-    background: rgba(184,151,58,0.12);
+    padding: 24px;
+    background: rgba(184,151,58,0.1);
     border: 0.5px solid rgba(184,151,58,0.4);
     border-radius: 8px;
     margin-top: 16px;
@@ -285,7 +273,7 @@
 
   .success-msg p {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 18px;
+    font-size: 20px;
     font-style: italic;
     color: var(--gold-light);
   }
@@ -297,7 +285,6 @@
     margin-top: 6px;
   }
 
-  /* FOOTER */
   .footer {
     padding: 24px 32px;
     text-align: center;
@@ -321,7 +308,6 @@
 <body>
 <div class="page">
 
-  <!-- HERO -->
   <div class="hero">
     <div class="eyebrow">Coming Soon</div>
     <h1 class="brand">The Elevation<br><em>Church</em></h1>
@@ -332,7 +318,6 @@
     <p class="tagline">"A place of purpose, community,<br>and encounter."</p>
   </div>
 
-  <!-- ABOUT -->
   <div class="section">
     <div class="section-label">Who we are</div>
     <p class="body-text">
@@ -343,34 +328,28 @@
     </p>
   </div>
 
-  <!-- PILLARS -->
-  <div class="section" style="padding-top: 0; border-bottom: 0.5px solid var(--border);">
-    <div class="section-label" style="padding-top: 40px;">What to expect</div>
+  <div class="section" style="border-bottom: 0.5px solid var(--border);">
+    <div class="section-label">What to expect</div>
     <div class="pillars">
       <div class="pillar">
-        <span class="pillar-icon">🙏</span>
         <div class="pillar-title">Worship</div>
         <p class="pillar-desc">Authentic, spirit-led gatherings that move you.</p>
       </div>
       <div class="pillar">
-        <span class="pillar-icon">📖</span>
         <div class="pillar-title">The Word</div>
         <p class="pillar-desc">Practical teaching grounded in scripture.</p>
       </div>
       <div class="pillar">
-        <span class="pillar-icon">🤝</span>
         <div class="pillar-title">Community</div>
         <p class="pillar-desc">Real relationships with people who get it.</p>
       </div>
       <div class="pillar">
-        <span class="pillar-icon">🌍</span>
         <div class="pillar-title">Purpose</div>
         <p class="pillar-desc">Faith that shapes how you live and lead.</p>
       </div>
     </div>
   </div>
 
-  <!-- FORM -->
   <div class="form-section">
     <div class="section-label">Stay connected</div>
     <h2 class="form-heading">Be the first to know<br>when we launch.</h2>
@@ -407,16 +386,15 @@
     <button class="submit-btn" onclick="handleSubmit()">Register my interest →</button>
 
     <div class="success-msg" id="success">
-      <p>You're on the list. 🙌</p>
+      <p>You're on the list.</p>
       <span>We'll be in touch with launch details soon.</span>
     </div>
   </div>
 
-  <!-- FOOTER -->
   <div class="footer">
     <p class="tec-mark">TEC Ijebu-Ode</p>
     <p>The Elevation Church · Ijebu-Ode Branch</p>
-    <p style="margin-top: 4px;">© 2025 · All rights reserved</p>
+    <p style="margin-top: 4px;">2025 · All rights reserved</p>
   </div>
 
 </div>
